@@ -1,0 +1,117 @@
+{
+  "taxonomy_version": 1,
+  "primary_domain": "ASTROSEC",
+  "scientific_domains": [
+    "seti",
+    "technosignatures",
+    "radio_astronomy",
+    "optical_astronomy",
+    "optical_seti",
+    "laser_communications",
+    "exoplanets",
+    "exomoons",
+    "astrobiology",
+    "biosignatures",
+    "habitable_worlds",
+    "interstellar_objects",
+    "intergalactic_objects",
+    "outer_solar_system",
+    "planetary_discovery",
+    "icy_moons",
+    "titan",
+    "pulsars",
+    "astronomical_timing",
+    "anomalous_observations"
+  ],
+  "infrastructure_domains": [
+    "observatory",
+    "spacecraft",
+    "ground_station",
+    "instrumentation",
+    "industrial_control",
+    "scientific_computing",
+    "hpc",
+    "gpu",
+    "research_software",
+    "software_supply_chain",
+    "hardware_supply_chain",
+    "data_acquisition",
+    "scientific_archive",
+    "public_api",
+    "alert_broker",
+    "distributed_network",
+    "cryptography",
+    "data_provenance",
+    "timing",
+    "communications",
+    "power",
+    "cooling",
+    "storage"
+  ],
+  "scientific_relevance": {
+    "R4": "direct_scientific_relevance",
+    "R3": "documented_infrastructure_relevance",
+    "R2": "potential_technological_relevance",
+    "R1": "contextual_relevance",
+    "R0": "outside_project_scope",
+    "RU": "unknown"
+  },
+  "evidence_categories": [
+    "confirmed_impact",
+    "verified_dependency",
+    "potential_exposure",
+    "potential_relevance",
+    "speculative_assessment",
+    "unknown"
+  ],
+  "dependency_status": [
+    "verified",
+    "inferred",
+    "unknown",
+    "not_applicable"
+  ],
+  "vulnerability_applicability": [
+    "confirmed",
+    "potential",
+    "not_affected",
+    "unknown"
+  ],
+  "exploitation_status": [
+    "confirmed",
+    "reported_unverified",
+    "unknown"
+  ],
+  "scientific_impact": [
+    "confirmed",
+    "potential",
+    "no_impact_documented",
+    "unknown"
+  ],
+  "impact_types": [
+    "availability",
+    "confidentiality",
+    "integrity",
+    "authenticity",
+    "continuity",
+    "measurement_integrity",
+    "timing_accuracy",
+    "calibration_integrity",
+    "data_completeness",
+    "archive_availability",
+    "processing_reproducibility",
+    "cryptographic_provenance"
+  ],
+  "remediation_status": [
+    "available",
+    "applied",
+    "partially_applied",
+    "unavailable",
+    "unknown"
+  ],
+  "evidence_confidence": [
+    "high",
+    "moderate",
+    "low",
+    "unknown"
+  ]
+}

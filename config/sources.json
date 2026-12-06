@@ -1,0 +1,232 @@
+[
+  {
+    "id": "cisa-kev",
+    "url": "https://github.com/cisagov/kev-data",
+    "kind": "git/json",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required",
+    "category": "supporting_cybersecurity",
+    "priority": "supporting"
+  },
+  {
+    "id": "cve",
+    "url": "https://github.com/CVEProject/cvelistV5",
+    "kind": "git/json",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required",
+    "category": "supporting_cybersecurity",
+    "priority": "supporting"
+  },
+  {
+    "id": "nvd",
+    "url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
+    "kind": "api",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required",
+    "category": "supporting_cybersecurity",
+    "priority": "supporting"
+  },
+  {
+    "id": "cisa-ics",
+    "url": "https://www.cisa.gov/news-events/ics-advisories",
+    "kind": "discovery",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required",
+    "category": "supporting_cybersecurity",
+    "priority": "supporting"
+  },
+  {
+    "id": "cert-eu",
+    "url": "https://cert.europa.eu/publications/",
+    "kind": "discovery",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required",
+    "category": "supporting_cybersecurity",
+    "priority": "supporting"
+  },
+  {
+    "id": "enisa",
+    "url": "https://www.enisa.europa.eu/",
+    "kind": "discovery",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required",
+    "category": "supporting_cybersecurity",
+    "priority": "supporting"
+  },
+  {
+    "id": "nsa",
+    "url": "https://www.nsa.gov/Cybersecurity/",
+    "kind": "discovery",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required",
+    "category": "supporting_cybersecurity",
+    "priority": "supporting"
+  },
+  {
+    "id": "linux",
+    "url": "https://lore.kernel.org/linux-cve-announce/",
+    "kind": "discovery",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required",
+    "category": "supporting_cybersecurity",
+    "priority": "supporting"
+  },
+  {
+    "id": "project-zero",
+    "url": "https://googleprojectzero.blogspot.com/",
+    "kind": "discovery",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required",
+    "category": "supporting_cybersecurity",
+    "priority": "supporting"
+  },
+  {
+    "id": "eso",
+    "url": "https://www.eso.org/public/announcements/",
+    "kind": "discovery",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required",
+    "category": "scientific_institution",
+    "priority": "primary"
+  },
+  {
+    "id": "alma",
+    "url": "https://almascience.eso.org/news",
+    "kind": "discovery",
+    "category": "scientific_institution",
+    "priority": "primary",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required"
+  },
+  {
+    "id": "rubin",
+    "url": "https://rubinobservatory.org/news",
+    "kind": "discovery",
+    "category": "scientific_institution",
+    "priority": "primary",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required"
+  },
+  {
+    "id": "skao",
+    "url": "https://www.skao.int/en/news",
+    "kind": "discovery",
+    "category": "scientific_institution",
+    "priority": "primary",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required"
+  },
+  {
+    "id": "noirlab",
+    "url": "https://noirlab.edu/public/",
+    "kind": "discovery",
+    "category": "scientific_institution",
+    "priority": "primary",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required"
+  },
+  {
+    "id": "nrao",
+    "url": "https://public.nrao.edu/",
+    "kind": "discovery",
+    "category": "scientific_institution",
+    "priority": "primary",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required"
+  },
+  {
+    "id": "seti-institute",
+    "url": "https://www.seti.org/",
+    "kind": "discovery",
+    "category": "scientific_institution",
+    "priority": "primary",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required"
+  },
+  {
+    "id": "nasa",
+    "url": "https://www.nasa.gov/",
+    "kind": "discovery",
+    "category": "space_agency",
+    "priority": "primary",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required"
+  },
+  {
+    "id": "nasa-oig",
+    "url": "https://oig.nasa.gov/",
+    "kind": "discovery",
+    "category": "institutional_oversight",
+    "priority": "primary",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required"
+  },
+  {
+    "id": "esa",
+    "url": "https://www.esa.int/",
+    "kind": "discovery",
+    "category": "space_agency",
+    "priority": "primary",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required"
+  },
+  {
+    "id": "stsci",
+    "url": "https://www.stsci.edu/",
+    "kind": "discovery",
+    "category": "scientific_institution",
+    "priority": "primary",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required"
+  },
+  {
+    "id": "astropy",
+    "url": "https://github.com/astropy/astropy/security",
+    "kind": "discovery",
+    "category": "scientific_software",
+    "priority": "primary",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required"
+  },
+  {
+    "id": "nasa-cfs",
+    "url": "https://github.com/nasa/cFS/security",
+    "kind": "discovery",
+    "category": "scientific_software",
+    "priority": "primary",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required"
+  },
+  {
+    "id": "github-advisories",
+    "url": "https://github.com/advisories",
+    "kind": "discovery",
+    "category": "supporting_cybersecurity",
+    "priority": "supporting",
+    "enabled": false,
+    "validation": "pending",
+    "redistribution": "review_required"
+  }
+]

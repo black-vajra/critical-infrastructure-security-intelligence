@@ -1,0 +1,2 @@
+# Data dictionary (draft)
+source: stable identifier, URL, terms, verification state. acquisition: source, retrieval UTC, HTTP status, payload hash, parser version, outcome. claim: source-specific assertion, stable subject ID, event/disclosure/update times, evidence reference, exploitation status, confidence and revision. Public records carry source URL, attribution, observed time, publication time, schema version and stable ID. CVSS and EPSS are separate; KEV is evidence of exploitation, not a sector-specific incident.
