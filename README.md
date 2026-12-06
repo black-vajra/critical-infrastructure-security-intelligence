@@ -3,7 +3,7 @@
 **Border Cyber Group**
 
 Initiated: 2026-12-06
-Phase 0: Foundation
+Phase 1: Acquisition and scientific relevance
 
 ## Mission
 
@@ -97,8 +97,27 @@ claims as established facts.
 
 ## Current status
 
-Phase 0: Foundation deployed.
-Collection and publication disabled.
+Phase 0: Foundation completed.
+
+Phase 1: Acquisition and scientific relevance initiated.
+
+The canonical public GitHub repository is established.
+Local and remote foundation commits have been synchronized.
+Direct ChatGPT repository access has been validated.
+
+Current engineering priorities:
+
+- Private operational state architecture.
+- Database schema engineering.
+- Content-addressed evidence preservation.
+- Public-source acquisition framework.
+- CISA KEV acquisition pilot.
+- Astronomical cybersecurity incident acquisition pilot.
+- Scientific relevance classification.
+- Reproducibility and idempotency validation.
+
+Collection and automated intelligence publication remain disabled.
+Permanent acquisition host allocation remains pending.
 
 See docs/ENGINEERING_STATE.md and
 docs/DEVELOPMENT_JOURNAL.md.
